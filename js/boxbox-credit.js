@@ -15,7 +15,7 @@
   }
 
   var CSS =
-    ':host{display:inline-block;font:500 12px/1.2 ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;color:inherit;letter-spacing:.02em}' +
+    ':host{display:inline-block!important;width:auto!important;max-width:100%;font:500 12px/1.2 ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;color:inherit;letter-spacing:.02em}' +
     '.cr{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:7px;padding:6px 2px;color:inherit;font:inherit;opacity:.85;transition:opacity .2s}' +
     '.cr:hover{opacity:1}.cr:focus-visible{outline:2px solid ' + O + ';outline-offset:3px;border-radius:4px}' +
     '.cur{display:inline-block;width:.5em;height:1.05em;background:' + O + ';margin-left:1px;vertical-align:-.15em;animation:bk 1.1s steps(1) infinite}' +
